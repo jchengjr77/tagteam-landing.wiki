@@ -10,7 +10,7 @@ There are two core focuses of this project:
 
 While there are a ton of other features we can and will throw in, these two focuses are what will set Tagteam apart from other productivity and collaboration tools.
 
-Creating a smooth, enjoyable user experience is of utmost importance. We want our users to have fun with Tagteam, and derive joy from tagging in and seeing all their teammates. With the coronavirus separating a lot of people, replacing face-to-face presence with a strong, personalized online real-time presenc3 will be key. This can be done by allowing users to dive into the profile and avatar customization, as well as integrating lighthearted humor into the design.
+Creating a smooth, enjoyable user experience is of utmost importance. We want our users to have fun with Tagteam, and derive joy from tagging in and seeing all their teammates. With the coronavirus separating a lot of people, replacing face-to-face presence with a strong, personalized online real-time presence will be key. This can be done by allowing users to dive into the profile and avatar customization, as well as integrating lighthearted humor into the design.
 
 # Feature Set (subject to change)
 
