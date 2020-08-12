@@ -1,3 +1,5 @@
+#### NOTE: After you have read this, go ahead and comment on [this issue](https://github.com/jchengjr77/tagteam/issues/1) saying you have read it.
+
 # What is it
 
 ### Tagteam is "a real-time telepresence and collaboration app for remote teams."
