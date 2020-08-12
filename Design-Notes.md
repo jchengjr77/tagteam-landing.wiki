@@ -10,3 +10,6 @@ Do we need more fonts?
 - ![#ff5f40](https://via.placeholder.com/15/ff5f40/000000?text=+) `#ff5f40`
 - ![#4d4d4d](https://via.placeholder.com/15/4d4d4d/000000?text=+) `#4d4d4d`
 
+# Logo and Art
+Tentative Logo: https://drive.google.com/file/d/1G7xyEH93Hs9fcW03wHxIvCZ1cFKIiAJ4/view?usp=sharing
+This logo really needs a rework, it is purely a placeholder right now.
