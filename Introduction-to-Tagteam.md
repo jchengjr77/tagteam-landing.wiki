@@ -42,3 +42,5 @@ Creating a smooth, enjoyable user experience is of utmost importance. We want ou
 [evergreen ui](https://evergreen.segment.com/)
 
 [easypeasy state management](https://easy-peasy.now.sh/)
+
+Note: tech stack is up for discussion. We can change parts of it if we see fit.
