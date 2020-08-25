@@ -5,6 +5,11 @@ Title font = [Rowdies](https://fonts.google.com/specimen/Rowdies?query=rowdies)
 Text font = [Quicksand](https://fonts.google.com/specimen/Quicksand?query=quicksand)
 Do we need more fonts?
 
+EDIT: Change of fonts
+Logo Font is still Rowdies
+Header font = [Muli](https://fonts.adobe.com/fonts/muli#fonts-section)
+Text font is still Quicksand
+
 # Color scheme: [here](https://colorhunt.co/palette/196117)
 - ![#24a19c](https://via.placeholder.com/15/24a19c/000000?text=+) `#24a19c`
 - ![#6ebfb5](https://via.placeholder.com/15/6ebfb5/000000?text=+) `#6ebfb5`
